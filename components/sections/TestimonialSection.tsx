@@ -1,8 +1,6 @@
 "use client";
 
-import { Star, Quote, ChevronLeft, ChevronRight } from "lucide-react";
-import { useState } from "react";
-import { Button } from "@/components/ui/button";
+import { Star } from "lucide-react";
 
 export default function TestimonialSection() {
   const testimonials = [
@@ -48,19 +46,7 @@ export default function TestimonialSection() {
     },
   ];
 
-  const [currentIndex, setCurrentIndex] = useState(0);
-
-  const nextTestimonial = () => {
-    setCurrentIndex((prev) => (prev + 1) % testimonials.length);
-  };
-
-  const prevTestimonial = () => {
-    setCurrentIndex(
-      (prev) => (prev - 1 + testimonials.length) % testimonials.length
-    );
-  };
-
-  const currentTestimonial = testimonials[currentIndex];
+  // Static grid (carousel disabled for simpler layout)
 
   return (
     <section className="py-24 relative overflow-hidden">
@@ -71,7 +57,7 @@ export default function TestimonialSection() {
             Top Rated On Google!
           </span>
           <h2 className="text-4xl lg:text-5xl font-bold text-white mb-4">
-            Here's A Few Of Our Favorite Google Reviews…
+            Here’s A Few Of Our Favorite Google Reviews…
           </h2>
         </div>
 

@@ -1,13 +1,6 @@
 "use client";
 
-import {
-  Clock,
-  Shield,
-  DollarSign,
-  Award,
-  Wrench,
-  HeartHandshake,
-} from "lucide-react";
+import { Clock, Shield, DollarSign } from "lucide-react";
 import { motion } from "framer-motion";
 import CarBadge from "@/components/svg/CarBadge";
 import MoneyBill from "@/components/svg/MoneyBill";

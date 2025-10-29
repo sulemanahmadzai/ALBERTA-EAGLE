@@ -86,7 +86,7 @@ export default function AboutSection() {
                 About Alberta Eagle
               </span>
               <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6 leading-tight">
-                Calgary's Most Trusted Junk Car Removal Company
+                Calgary’s Most Trusted Junk Car Removal Company
               </h2>
               <p className="text-lg text-white/80 leading-relaxed mb-4">
                 We pay cash for junk, scrap, broken, or unwanted vehicles
@@ -94,7 +94,7 @@ export default function AboutSection() {
                 quick, transparent and hassle‑free.
               </p>
               <p className="text-lg text-white/80 leading-relaxed">
-                Call us and you'll get a fair offer, free towing, and payment on
+                Call us and you’ll get a fair offer, free towing, and payment on
                 the spot. No matter the make, model, or condition – we always
                 pay.
               </p>

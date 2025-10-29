@@ -230,7 +230,7 @@ export default function HeroSection() {
                     className="w-full bg-gradient-to-r from-primary to-secondary text-black py-6 text-lg font-extrabold btn-sheen"
                     onClick={() => setConfettiKey((k) => k + 1)}
                   >
-                    Let's Go →
+                    Let’s Go →
                   </Button>
                 </div>
               </div>

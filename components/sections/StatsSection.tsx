@@ -121,7 +121,7 @@ function StatCard({
   duration,
   delay,
 }: {
-  icon: any;
+  icon: React.ComponentType<{ className?: string }>;
   number: number;
   suffix: string;
   label: string;

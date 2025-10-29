@@ -1,16 +1,7 @@
 "use client";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import {
-  Clock,
-  MapPin,
-  Facebook,
-  Twitter,
-  Instagram,
-  Search,
-  MessageCircle,
-  PhoneCall,
-} from "lucide-react";
+import { MessageCircle, PhoneCall } from "lucide-react";
 
 export default function Header() {
   return (

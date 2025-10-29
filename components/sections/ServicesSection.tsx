@@ -167,7 +167,7 @@ export default function ServicesSection() {
 
           <div className="relative space-y-6">
             <h3 className="text-3xl lg:text-4xl font-bold">
-              Don't See the Service You Need?
+              Don’t See the Service You Need?
             </h3>
             <p className="text-xl text-white/90 max-w-2xl mx-auto">
               We offer a comprehensive range of auto repair services. Contact us
